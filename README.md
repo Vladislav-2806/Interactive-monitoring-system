@@ -1,8 +1,6 @@
 # Interactive-monitoring-system
 The code and files will appear within a few days.
 
-# Коротко о программе
-
 Десктопное приложение для мониторинга и диагностики качества
 интернет-соединения на основе телеметрии с роутеров.
 
@@ -22,9 +20,33 @@ The code and files will appear within a few days.
 - **Рекомендации** — приоритеты действий с учётом критичности, длительности, района и массовости
 - **Excel** — отчёты по устройствам, оповещениям, районам и рекомендациям
 
+## Скриншоты
+
+**Главный экран — дашборд с карточками**
+
+![Главный экран](demonstration4.png)
+
+**Статистика по сети**
+
+![Статистика](demonstration3.png)
+
+**Подробнее о роутере**
+
+![Подробнее о роутере](demonstration2.png)
+
+**Выгрузка отчёта в Excel**
+
+![Выгрузка отчёта](demonstration1.png)
+
 ## Стек
 
 `Python 3.10+` · `Dear PyGui` · `openpyxl` · `pygame-ce`
+
+## Запуск
+
+```bash
+pip install dearpygui openpyxl pygame-ce
+python main.py
 
 ## Запуск
 
