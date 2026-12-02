@@ -38,6 +38,10 @@ The code and files will appear within a few days.
 
 ![Выгрузка отчёта](demonstration1.png)
 
+> **Звук уведомлений:** файл `noti_sound.mp3` не входит в репозиторий.
+> Добавьте свой `.mp3` рядом с `main.py` — приложение подхватит его
+> автоматически. Если файла нет, уведомления работают без звука.
+
 ## Стек
 
 `Python 3.10+` · `Dear PyGui` · `openpyxl` · `pygame-ce`
