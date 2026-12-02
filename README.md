@@ -1,5 +1,4 @@
 # Interactive-monitoring-system
-The code and files will appear within a few days.
 
 Десктопное приложение для мониторинга и диагностики качества
 интернет-соединения на основе телеметрии с роутеров.
